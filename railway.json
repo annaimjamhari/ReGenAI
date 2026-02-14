@@ -1,0 +1,15 @@
+{
+  "build": "npm run build",
+  "start": "node server.js",
+  "env": {
+    "NODE_ENV": "production",
+    "PORT": "${PORT}",
+    "DB_HOST": "${{PGHOST}}",
+    "DB_PORT": "${{PGPORT}}",
+    "DB_NAME": "${{PGDATABASE}}",
+    "DB_USER": "${{PGUSER}}",
+    "DB_PASSWORD": "${{PGPASSWORD}}",
+    "JWT_SECRET": "${{JWT_SECRET}}",
+    "WEBHOOK_BASE_URL": "${{RAILWAY_STATIC_URL}}"
+  }
+}

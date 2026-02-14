@@ -1,0 +1,49 @@
+[
+  {
+    "headers": {
+      "host": "fwsnn9sg.rpcld.cc",
+      "user-agent": "node",
+      "content-length": "333",
+      "accept": "*/*",
+      "accept-encoding": "gzip, br",
+      "accept-language": "*",
+      "baggage": "sentry-environment=production,sentry-public_key=881a65b30f3980a11330257d96a25df4,sentry-trace_id=9262c0c446c14fd50f3c25b70e0d508f,sentry-org_id=4510431264178176",
+      "cdn-loop": "cloudflare; loops=1",
+      "cf-connecting-ip": "103.47.227.110",
+      "cf-ipcountry": "SG",
+      "cf-ray": "9cdb37a1f899f93a-SIN",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "content-type": "application/json",
+      "sec-fetch-mode": "cors",
+      "sentry-trace": "9262c0c446c14fd50f3c25b70e0d508f-ce421ca33e6a2480",
+      "x-forwarded-for": "103.47.227.110, 172.68.164.17",
+      "x-forwarded-host": "fwsnn9sg.rpcld.cc",
+      "x-forwarded-port": "443",
+      "x-forwarded-proto": "https",
+      "x-forwarded-server": "48b78944b8a9",
+      "x-kirimchat-delivery": "b8904cfd-d92e-40ea-95d0-d28a0b94885b_cml1rch322f1inqz9z7f9o6j6",
+      "x-kirimchat-event": "message.received",
+      "x-kirimchat-idempotency-key": "cmlm26sr50cwbcbgydop0p09f_message.received_29517632",
+      "x-kirimchat-signature": "b092f3b84556171d22c444c80c8da312d69761ff458aea8ba6754cc94e245ee5",
+      "x-real-ip": "172.68.164.17"
+    },
+    "params": {},
+    "query": {},
+    "body": {
+      "event_type": "message.received",
+      "event_id": "b8904cfd-d92e-40ea-95d0-d28a0b94885b",
+      "timestamp": "2026-02-14T08:32:51.477Z",
+      "data": {
+        "message_id": "cmlm26sr50cwbcbgydop0p09f",
+        "customer_id": "cmlm1o02g0agbcbgy6i9z79z9",
+        "customer_phone": "601132476974",
+        "direction": "inbound",
+        "message_type": "text",
+        "content": "No. Thank",
+        "channel": "whatsapp"
+      }
+    },
+    "webhookUrl": "https://fwsnn9sg.rpcld.cc/webhook/save-to-memory",
+    "executionMode": "production"
+  }
+]

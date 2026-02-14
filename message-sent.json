@@ -1,0 +1,49 @@
+[
+  {
+    "headers": {
+      "host": "fwsnn9sg.rpcld.cc",
+      "user-agent": "node",
+      "content-length": "616",
+      "accept": "*/*",
+      "accept-encoding": "gzip, br",
+      "accept-language": "*",
+      "baggage": "sentry-environment=production,sentry-public_key=881a65b30f3980a11330257d96a25df4,sentry-trace_id=f654442a3254ed34fa9ef87db03f08f1,sentry-org_id=4510431264178176",
+      "cdn-loop": "cloudflare; loops=1",
+      "cf-connecting-ip": "103.47.227.110",
+      "cf-ipcountry": "SG",
+      "cf-ray": "9cdb3826fb7a4da3-SIN",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "content-type": "application/json",
+      "sec-fetch-mode": "cors",
+      "sentry-trace": "f654442a3254ed34fa9ef87db03f08f1-bd04e2eb5e66ac22",
+      "x-forwarded-for": "103.47.227.110, 172.70.93.96",
+      "x-forwarded-host": "fwsnn9sg.rpcld.cc",
+      "x-forwarded-port": "443",
+      "x-forwarded-proto": "https",
+      "x-forwarded-server": "48b78944b8a9",
+      "x-kirimchat-delivery": "6080da0f-108b-4a63-b44c-8c47fa6cb5a1_cml1rch322f1inqz9z7f9o6j6",
+      "x-kirimchat-event": "message.sent",
+      "x-kirimchat-idempotency-key": "cmlm2796i0czscbgyquvq1k3i_message.sent_29517633",
+      "x-kirimchat-signature": "116df9cdac76a0ea6260ae7a458290bffba83fb613ab1c5fdd30b7900cedffaa",
+      "x-real-ip": "172.70.93.96"
+    },
+    "params": {},
+    "query": {},
+    "body": {
+      "event_type": "message.sent",
+      "event_id": "6080da0f-108b-4a63-b44c-8c47fa6cb5a1",
+      "timestamp": "2026-02-14T08:33:12.769Z",
+      "data": {
+        "message_id": "cmlm2796i0czscbgyquvq1k3i",
+        "customer_id": "cmlm1o02g0agbcbgy6i9z79z9",
+        "customer_phone": "601132476974",
+        "direction": "outbound",
+        "message_type": "text",
+        "content": "Understood. Thank you for letting us know.\n\nJust to share, we also offer *flexible installment plans* ranging from *6 to 24 months* if that helps.\n\nWould you be interested in a complimentary *hearing assessment* or a *no-obligation take-home trial* to explore options tailored to your needs?",
+        "channel": "whatsapp"
+      }
+    },
+    "webhookUrl": "https://fwsnn9sg.rpcld.cc/webhook/save-to-memory",
+    "executionMode": "production"
+  }
+]

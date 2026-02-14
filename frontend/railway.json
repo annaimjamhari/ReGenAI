@@ -1,0 +1,9 @@
+{
+  "build": {
+    "command": "npm run build",
+    "output": "build"
+  },
+  "start": {
+    "command": "npx serve -s build -p "
+  }
+}
